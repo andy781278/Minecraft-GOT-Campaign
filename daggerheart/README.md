@@ -2,7 +2,7 @@
 
 A Markdown and JSON version of the Daggerheart System Reference Document 2.0 (2026-08-25 release), with one file per entity. The folder layout and the JSON field names follow
 [seansbox/daggerheart-srd](https://github.com/seansbox/daggerheart-srd).
-
+-[ ]
 ## Contents
 
 | Folder | Entries |

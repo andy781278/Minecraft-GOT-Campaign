@@ -1,0 +1,6 @@
+- [ ] Gameplay mode: heist, escort, dungeon, social, travel, defense, or investigation
+- [ ] Central NPC: who they are and what their problem is
+- [ ] Decision: the choice the party faces there
+- [ ] What it provides: a faction job, a countdown effect, crafting materials, or a Relic
+- [ ] History revealed: which part of the timeline the party learns there
+- [ ] Mood: one word
