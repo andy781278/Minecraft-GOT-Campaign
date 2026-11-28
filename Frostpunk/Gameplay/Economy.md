@@ -1,13 +1,15 @@
 The currency of New Ludendorf is Heatstamps. Heatstamps were first issued to workers in exchange for heat/fuel. Then tax started to be collected through it, thus it started being used for general transaction.
 
 ### Lifestyles
-| Lifestyles  | Heatstamps Per day | What it means                                                           | Who lives this way                                                       | Bonus Effects                                                                                        |
-| ----------- | ------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
-| Wretched    | 0                  | No bought heat or food. Sleeping in the outer city or wherever is free. | Homeless, scavengers, beggars                                            | take 1 less downtime move for sr and lr                                                              |
-| Squalid     | 4                  | Allocated heat hours and basic rations. A shared room.                  | Factory workers, coal porters, snow clearers, conscripts, Sunken runners |                                                                                                      |
-| Modest      | 8                  | Extra coal beyond the allocation, full rations, a private room          | Hub crews, clerks, wall guards, salvage crews, Technomancer journeymen   | take 1 extra downtime move for sr                                                                    |
-| Comfortable | 15                 | District 1 housing with 10 hours of heat, better food                   | Officials, Hound officers, doctors, Technomancer masters                 | take 1 extra downtime move for sr and lr                                                             |
-| Wealthy     | 30                 | oil for fuel, servants, private housing, luxury                         | Stewards, senior officers, Sunken bosses                                 | take 1 extra downtime move for sr and lr. Draw attention to yourself. Gain access to certain places. |
+Your lifestyle should be 80% of your income.
+
+| Lifestyles  | Heatstamps Per day | What it means                                                           | Who lives this way                                                  | Bonus Effects                                                                                        |
+| ----------- | ------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Wretched    | 0                  | No bought heat or food. Sleeping in the outer city or wherever is free. | Homeless, scavengers, beggars                                       | take 1 less downtime move for sr and lr                                                              |
+| Squalid     | 4                  | Allocated heat hours and basic rations. A shared room.                  | Factory workers, coal porters, snow clearers, conscripts, Criminals |                                                                                                      |
+| Modest      | 8                  | Extra coal beyond the allocation, full rations, a private room          | Hub crews, clerks, wall guards, salvage crews                       | take 1 extra downtime move for sr                                                                    |
+| Comfortable | 15                 | District 1 housing with 10 hours of heat, better food                   | Officials, Hound Officers, Doctors, Technomancer Engineers          | take 1 extra downtime move for sr and lr                                                             |
+| Wealthy     | 30                 | oil for fuel, servants, private housing, luxury                         | Stewards, Senior officers, Sunken Mob Bosses                        | take 1 extra downtime move for sr and lr. Draw attention to yourself. Gain access to certain places. |
 
 ### Weapon/Armor Price
 
